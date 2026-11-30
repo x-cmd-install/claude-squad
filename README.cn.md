@@ -38,22 +38,22 @@ x install claude-squad
 
 ## 流行度
 
-- **Star**: 8,883 · **Fork**: 641 · **开放 issue**: 134 · **贡献者**: 21
+- **Star**: 8,891 · **Fork**: 640 · **开放 issue**: 134 · **贡献者**: 21
 
 ## 累计统计
 
-- **发布数**: 20 · **已合并 PR**: 77 · **开放 PR**: 39 · **已关闭 issue**: 121 · **开放 issue**: 13 · **提交数**: 223
+- **发布数**: 20 · **已合并 PR**: 77 · **开放 PR**: 39 · **已关闭 issue**: 122 · **开放 issue**: 12 · **提交数**: 223
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 1 | 5 | 0 | 0 | 1 |
-| last60d | 2026-09-30 | 0 | 1 | 5 | 0 | 1 | 1 |
-| 90d | 2026-08-31 | 0 | 1 | 6 | 0 | 1 | 1 |
-| last180d | 2026-06-02 | 2 | 5 | 13 | 1 | 4 | 7 |
-| 360d | 2025-12-04 | 6 | 20 | 27 | 19 | 10 | 27 |
-| last720d | 2024-12-09 | 20 | 77 | 39 | 121 | 13 | 223 |
+| 30d | 2026-10-31 | 0 | 1 | 5 | 0 | 0 | 1 |
+| last60d | 2026-10-01 | 0 | 1 | 5 | 0 | 1 | 1 |
+| 90d | 2026-09-01 | 0 | 1 | 6 | 0 | 1 | 1 |
+| last180d | 2026-06-03 | 2 | 5 | 13 | 1 | 4 | 7 |
+| 360d | 2025-12-05 | 6 | 20 | 27 | 20 | 9 | 27 |
+| last720d | 2024-12-10 | 20 | 77 | 39 | 122 | 12 | 223 |
 
 ## Release 资产
 
@@ -67,6 +67,14 @@ x install claude-squad
 | [claude-squad_1.0.20_windows_amd64.zip](https://github.com/smtg-ai/claude-squad/releases/download/v1.0.20/claude-squad_1.0.20_windows_amd64.zip) | 1.9 MiB | `native/win/x64` |
 | [claude-squad_1.0.20_windows_arm64.zip](https://github.com/smtg-ai/claude-squad/releases/download/v1.0.20/claude-squad_1.0.20_windows_arm64.zip) | 1.7 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/claude-squad) 上共有 **4** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.0.20` | ✅ latest |
+
 ## 改进这些数据
 
 claude-squad 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `claude-squad` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -76,4 +84,4 @@ claude-squad 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T08:32:55Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T09:16:23Z._
