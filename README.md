@@ -38,7 +38,7 @@ Total: **13,309** lines of code across **63** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,947 · **Forks**: 647 · **Open issues**: 135 · **Contributors**: 21
+- **Stars**: 8,951 · **Forks**: 647 · **Open issues**: 135 · **Contributors**: 21
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **13,309** lines of code across **63** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 1 | 7 | 0 | 1 | 1 |
-| last60d | 2026-10-09 | 0 | 1 | 7 | 0 | 2 | 1 |
-| 90d | 2026-09-09 | 0 | 1 | 8 | 0 | 2 | 1 |
-| last180d | 2026-06-11 | 2 | 5 | 15 | 1 | 5 | 7 |
-| 360d | 2025-12-13 | 6 | 20 | 29 | 23 | 7 | 27 |
-| last720d | 2024-12-18 | 20 | 77 | 41 | 125 | 10 | 223 |
+| 30d | 2026-11-09 | 0 | 1 | 7 | 0 | 1 | 1 |
+| last60d | 2026-10-10 | 0 | 1 | 7 | 0 | 2 | 1 |
+| 90d | 2026-09-10 | 0 | 1 | 8 | 0 | 2 | 1 |
+| last180d | 2026-06-12 | 2 | 5 | 15 | 1 | 5 | 7 |
+| 360d | 2025-12-14 | 6 | 20 | 29 | 22 | 7 | 27 |
+| last720d | 2024-12-19 | 20 | 77 | 41 | 125 | 10 | 223 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for claude-squad lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:32:35Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:45:38Z._
