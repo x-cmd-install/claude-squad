@@ -38,22 +38,22 @@ Total: **13,309** lines of code across **63** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,013 · **Forks**: 649 · **Open issues**: 135 · **Contributors**: 21
+- **Stars**: 9,019 · **Forks**: 650 · **Open issues**: 135 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 77 · **Open PRs**: 40 · **Closed issues**: 125 · **Open issues**: 10 · **Commits**: 223
+- **Releases**: 20 · **Merged PRs**: 77 · **Open PRs**: 41 · **Closed issues**: 125 · **Open issues**: 10 · **Commits**: 223
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-25 | 0 | 1 | 7 | 0 | 2 | 1 |
-| 90d | 2026-09-25 | 0 | 1 | 7 | 0 | 2 | 1 |
-| last180d | 2026-06-27 | 1 | 3 | 13 | 0 | 5 | 4 |
-| 360d | 2025-12-29 | 5 | 19 | 27 | 17 | 7 | 25 |
-| last720d | 2025-01-03 | 20 | 77 | 40 | 125 | 10 | 223 |
+| 30d | 2026-11-25 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-26 | 0 | 1 | 8 | 0 | 2 | 1 |
+| 90d | 2026-09-26 | 0 | 1 | 8 | 0 | 2 | 1 |
+| last180d | 2026-06-28 | 1 | 3 | 13 | 0 | 5 | 4 |
+| 360d | 2025-12-30 | 5 | 19 | 28 | 17 | 7 | 25 |
+| last720d | 2025-01-04 | 20 | 77 | 41 | 125 | 10 | 223 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for claude-squad lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:23:46Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:27:50Z._
