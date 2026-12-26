@@ -38,7 +38,7 @@ Total: **13,309** lines of code across **63** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,019 · **Forks**: 650 · **Open issues**: 135 · **Contributors**: 21
+- **Stars**: 9,023 · **Forks**: 650 · **Open issues**: 135 · **Contributors**: 21
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **13,309** lines of code across **63** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-26 | 0 | 1 | 8 | 0 | 2 | 1 |
-| 90d | 2026-09-26 | 0 | 1 | 8 | 0 | 2 | 1 |
-| last180d | 2026-06-28 | 1 | 3 | 13 | 0 | 5 | 4 |
-| 360d | 2025-12-30 | 5 | 19 | 28 | 17 | 7 | 25 |
-| last720d | 2025-01-04 | 20 | 77 | 41 | 125 | 10 | 223 |
+| 30d | 2026-11-26 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-27 | 0 | 1 | 8 | 0 | 2 | 1 |
+| 90d | 2026-09-27 | 0 | 1 | 8 | 0 | 2 | 1 |
+| last180d | 2026-06-29 | 1 | 3 | 13 | 0 | 5 | 4 |
+| 360d | 2025-12-31 | 5 | 19 | 28 | 17 | 7 | 25 |
+| last720d | 2025-01-05 | 20 | 77 | 41 | 125 | 10 | 223 |
 
 ## Release assets
 
@@ -67,6 +67,14 @@ Total: **13,309** lines of code across **63** files in the top 5 languages.
 | [claude-squad_1.0.20_windows_amd64.zip](https://github.com/smtg-ai/claude-squad/releases/download/v1.0.20/claude-squad_1.0.20_windows_amd64.zip) | 1.9 MiB | `native/win/x64` |
 | [claude-squad_1.0.20_windows_arm64.zip](https://github.com/smtg-ai/claude-squad/releases/download/v1.0.20/claude-squad_1.0.20_windows_arm64.zip) | 1.7 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/claude-squad). **5** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.0.20` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for claude-squad lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `claude-squad` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -76,4 +84,4 @@ Install metadata for claude-squad lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:27:50Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:13:50Z._
