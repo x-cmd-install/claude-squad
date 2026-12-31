@@ -14,11 +14,11 @@ x install claude-squad
 
 ## Code insight
 
-Total: **13,309** lines of code across **63** files in the top 5 languages.
+Total: **13,356** lines of code across **63** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 7,024 | 1,043 | 1,320 | 48 |
+| Go | 7,071 | 1,044 | 1,325 | 48 |
 | Json | 5,321 | 0 | 0 | 3 |
 | Css | 434 | 2 | 68 | 4 |
 | Sh | 292 | 27 | 55 | 4 |
@@ -33,27 +33,27 @@ Total: **13,309** lines of code across **63** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.20` (2026-08-20)
-- **Last commit**: 2026-11-13
+- **Last commit**: 2026-12-31
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 9,032 · **Forks**: 652 · **Open issues**: 135 · **Contributors**: 21
+- **Stars**: 9,036 · **Forks**: 652 · **Open issues**: 135 · **Contributors**: 22
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 77 · **Open PRs**: 41 · **Closed issues**: 125 · **Open issues**: 10 · **Commits**: 223
+- **Releases**: 20 · **Merged PRs**: 78 · **Open PRs**: 40 · **Closed issues**: 125 · **Open issues**: 10 · **Commits**: 224
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-31 | 0 | 1 | 8 | 0 | 1 | 1 |
-| 90d | 2026-10-01 | 0 | 1 | 8 | 0 | 2 | 1 |
-| last180d | 2026-07-03 | 1 | 3 | 12 | 0 | 5 | 4 |
-| 360d | 2026-01-04 | 5 | 19 | 28 | 17 | 7 | 25 |
-| last720d | 2025-01-09 | 20 | 77 | 41 | 125 | 10 | 223 |
+| 30d | 2026-12-01 | 0 | 1 | 2 | 0 | 1 | 1 |
+| last60d | 2026-11-01 | 0 | 2 | 7 | 0 | 1 | 2 |
+| 90d | 2026-10-02 | 0 | 2 | 7 | 0 | 2 | 2 |
+| last180d | 2026-07-04 | 1 | 4 | 11 | 0 | 5 | 5 |
+| 360d | 2026-01-05 | 5 | 20 | 27 | 17 | 7 | 26 |
+| last720d | 2025-01-10 | 20 | 78 | 40 | 125 | 10 | 224 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for claude-squad lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:50:23Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:50:39Z._
